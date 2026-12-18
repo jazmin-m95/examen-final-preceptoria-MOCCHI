@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/El-rol-de-la-Preceptoria-frente-al-acoso-escolar-y-las-burlas-dig-e82m02tkx03qyxk
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
